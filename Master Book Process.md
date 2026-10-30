@@ -359,7 +359,9 @@ Running concurrently, the team begins producing supplemental content, with the r
 
 Social content seeding also begins during this phase, repurposing key frameworks and portable stories from the book into Dan's content calendar to begin building awareness ahead of launch.
 
-**Deliverable:** Final approved page proofs signed off to print, plus a completed reader workbook and an initial batch of seeded social content.
+The audiobook runs at the same time. Record from the latest proofs once every manuscript change is in the script. Sessions are timed blocks of about 2 hours, capped near 3 hours, with a new track per chapter inside one session file. The director punches in on live mistakes. Remaining fixes wait for a pickup session 3 to 5 weeks after the draft files, run from one document so each line is already cued. The day-of routine and the pickup playbook are in `Phase 12 - Typesetting & Production/Audiobook Production Checklist.md`. The session log and delivery details are in `Audiobook Recording Brief.md` in the same folder.
+
+**Deliverable:** Final approved page proofs signed off to print, plus a completed reader workbook, an initial batch of seeded social content, and audiobook files delivered to the publisher.
 
 ---
 

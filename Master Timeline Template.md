@@ -353,10 +353,18 @@ Chapters are drafted using the Chapter Blueprint as input. Draft is rough and in
 
 #### Phase 12b: Audiobook *(runs concurrently during Typesetting)*
 **Owner:** Book CEO | **Talent:** Dan Martell
-**Duration:** ~2 weeks recording + production time
+**Duration:** recording blocks over 2 to 3 weeks, then about 3 weeks of studio editing, then a pickup session 3 to 5 weeks after the draft files
+**Checklist:** `Phase 12 - Typesetting & Production/Audiobook Production Checklist.md`
 
-- [ ] Recording sessions scheduled and completed
-- [ ] Audio produced and delivered to publisher/distributor
+Count back from Audiobook Recording Complete (~4.5 months before launch) so the pickup and the file delivery finish by that date. Also stay inside the production company's window. Late fees start after its end date.
+
+- [ ] Location, production company, director, and local engineer confirmed. Sound check (30 to 45 minutes) scheduled.
+- [ ] Dates confirmed with Dan's assistant, the director, and the engineer. Each session blocked, including drive time. Production start is 15 minutes before Dan arrives.
+- [ ] Record from the latest proofs. Commentary question doc sent to the director. Commentaries recorded after the full book read.
+- [ ] Recording sessions completed inside the production company's window
+- [ ] Edits caught while recording sent to the publisher and the typesetter
+- [ ] Team listen-through done. One pickup document, with clips cued, shared with the engineer and Dan before the pickup session.
+- [ ] Pickup session completed and final audio delivered to the publisher
 
 ---
 
@@ -416,3 +424,4 @@ Chapters are drafted using the Chapter Blueprint as input. Draft is rough and in
 - **Endorsement outreach needs a long runway.** High-profile endorsers are slow to respond. Start outreach during Substantive Editing, not at the end.
 - **Licensed content approval needs the longest runway of all.** Rights holders (studios, networks, publishers, estates) can take 3–6+ months to respond — send outreach within 2 weeks of first draft completion, never wait for editing. Learned on *Let Go To Grow*: the Ted Lasso reference required rights-holder outreach during copy editing, far later than ideal. Always draft a fallback version of each reference so a non-response never blocks the printer deadline.
 - **The foreword should be commissioned early** but is not blocking — it can be written while editing is in progress as long as it is received before final manuscript submission.
+- **Audiobook pickup prep is a scheduled deliverable.** Build one pickup document per session (reason, timestamp, original text, recorded text, line to read, clip cued) and share it before the day. Start production 15 minutes before Dan arrives. Full routine: `Phase 12 - Typesetting & Production/Audiobook Production Checklist.md`.
