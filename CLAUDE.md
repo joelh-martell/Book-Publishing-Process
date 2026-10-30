@@ -8,13 +8,14 @@ This folder contains the master playbook for how Dan Martell's books get written
 
 ## Current Status
 
-**Where we are:** The core process structure is built — 13 phase folders with templates, plus the two master documents (`Master Book Process.md` narrative + `Master Timeline Template.md` working checklist). Currently in refinement mode: adding parallel workstreams, templates, and lessons learned as they surface.
+**Where we are:** The core process structure is built — 13 phase folders with templates, plus the two master documents (`Master Book Process.md` narrative + `Master Timeline Template.md` working checklist). Currently in refinement mode: adding parallel workstreams, templates, and lessons learned as they surface. Phase 12 now includes an audiobook production checklist (session-day prep, the pickup document, and upgrades for next time).
 
 **Key documents:**
 - `Master Book Process.md` — the narrative playbook (phases, owners, durations, deliverables)
 - `Master Timeline Template.md` — the working timeline/checklist version with milestones counted back from launch (~24 months)
 - `Book Blueprint/` — tone/style and chapter structure blueprints (BBYT)
 - Phase folders 1–13 — templates and examples per phase
+- `Phase 12 - Typesetting & Production/Audiobook Production Checklist.md`: day-of audiobook routine and pickup playbook (session log stays in `Audiobook Recording Brief.md`)
 
 **Parallel workstreams defined so far** (both start immediately after first draft, resolve before copy editing):
 1. Licensed Content Approval Outreach (rights-holder permissions; Ted Lasso example)
@@ -30,6 +31,13 @@ This folder contains the master playbook for how Dan Martell's books get written
 ---
 
 ## Change Log
+
+### 2026-10-30 - Audiobook production checklist added
+- Created `Phase 12 - Typesetting & Production/Audiobook Production Checklist.md`: leave-for-session list, right-before-recording list, one pickup document per session (reason, timestamp, original text, recorded text, line to read, clip cued), and upgrades for next time. Source: Joel's Oct 30, 2026 voice note plus the saved audiobook notes.
+- `Audiobook Recording Brief.md`: linked the checklist and corrected three items that conflicted with those notes (one chapter per session, re-record flubs before moving on, and a loose 2-3 hour cap).
+- `Master Timeline Template.md`: expanded Phase 12b and added a future-project note.
+- `Master Book Process.md`: added a short audiobook note to Phase 12.
+- Decision (Joel, Oct 30, 2026): the producer or engineer owns preparing the pickup document and cueing the clips. Our team still does the listen-through and sends the listener notes.
 
 ### 2026-06-15 — Non-Endorsement clause template added
 - Created new top-level `Contract Clauses/` folder for cross-cutting (non-phase-specific) contract language.
