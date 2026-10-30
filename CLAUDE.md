@@ -27,7 +27,6 @@ This folder contains the master playbook for how Dan Martell's books get written
 - [ ] Chapter Blueprint section in Master Book Process may need expansion (or a direct reference to the blueprint doc) — noted in the doc's own closing notes.
 - [ ] Possible sample question framework for Dan interviews (Phase 6/7 area) — also noted in the doc's closing notes.
 - [ ] Legal counsel to confirm the BC-law consent form remains appropriate for each new book (e.g., US-based signers).
-- [ ] **Pickup document owner:** decide who prepares the audiobook pickup document (the engineer, or our team). The engineer or producer still arrives with the document and the clips cued. See `Phase 12 - Typesetting & Production/Audiobook Production Checklist.md`.
 
 ---
 
@@ -38,7 +37,7 @@ This folder contains the master playbook for how Dan Martell's books get written
 - `Audiobook Recording Brief.md`: linked the checklist and corrected three items that conflicted with those notes (one chapter per session, re-record flubs before moving on, and a loose 2-3 hour cap).
 - `Master Timeline Template.md`: expanded Phase 12b and added a future-project note.
 - `Master Book Process.md`: added a short audiobook note to Phase 12.
-- Open item left in place: who prepares the pickup document (engineer or our team) is still undecided.
+- Decision (Joel, Oct 30, 2026): the producer or engineer owns preparing the pickup document and cueing the clips. Our team still does the listen-through and sends the listener notes.
 
 ### 2026-06-15 — Non-Endorsement clause template added
 - Created new top-level `Contract Clauses/` folder for cross-cutting (non-phase-specific) contract language.

@@ -104,7 +104,7 @@ Record commentaries after the full book read, in one block. *Buy Back Your Time*
 
 One document per pickup session. Dan's standard is "play clip, play clip": every line is already written out, and a clip is cued, so the session is play clip, read the line, next. Build it so nobody scrolls the book to find the spot or the problem. Done this way, pickup time can be cut about in half.
 
-The engineer or producer arrives with the document and the clips. Who prepares that package is still an open item (see below). Share it with the engineer and with Dan before the session so nobody is prepping live.
+The producer or engineer owns this document. They prepare it, cue the clips, and bring the package to the session. Our team listens through the draft and sends listener notes. Share the finished document with Dan before the session, with every line and clip already cued.
 
 A full re-record of the intro or a chapter is a separate hourly charge. On the reference production that was about $100/hr, and unused time from the original booking did not cover it.
 
@@ -112,17 +112,17 @@ A full re-record of the intro or a chapter is a separate hourly charge. On the r
 
 - [ ] Team listen-through of the draft audio is done. A short list from the studio is a reason to keep listening. On the reference production, the studio average for a book this length was under 40 pickups.
 - [ ] Listener on our team is assigned when the draft files arrive
-- [ ] Every source is merged into the one document: the producer's corrections sheet, and listener notes with timestamps
-- [ ] A clip is cued for each row, in session order
-- [ ] Document and clips are shared with the engineer and with Dan before the session
-- [ ] Engineer or producer has reviewed them before call time
+- [ ] Listener notes sent to the producer or engineer
+- [ ] Producer or engineer merges every source into the one document: their corrections sheet, and the listener notes with timestamps
+- [ ] Producer or engineer cues a clip for each row, in session order
+- [ ] Finished document and clips shared with Dan before the session. Producer and engineer both have them before call time.
 
 ### Pickup document (copy once per session)
 
 **Book:** [Title]
 **Session date:** [Date]
-**Prepared by:** [Name]
-**Shared with engineer and Dan:** [Date]
+**Prepared by:** Producer or engineer ([Name])
+**Shared with Dan:** [Date]
 
 Original text is the manuscript line. Recorded text is what was spoken. Line to read is the exact words Dan says on the pickup, written out in full.
 
@@ -158,15 +158,9 @@ These are already built into the sections above. Check them when you set up the 
 - [ ] 2-hour blocks, cap near 3 hours, new track per chapter inside one session file
 - [ ] Director punches in during the take. Remaining fixes wait for the pickup session.
 - [ ] Our team listens through the draft. The studio list is one input. The listen-through supplies the rest.
-- [ ] One pickup document per session, with reason, timestamp, original text, recorded text, the line to read, and a clip cued
+- [ ] One pickup document per session, prepared by the producer or engineer, with reason, timestamp, original text, recorded text, the line to read, and a clip cued
 - [ ] Read the take from a screen. Give Dan a physical copy only for his review before the window.
 - [ ] Block drive time. If dates move: Dan's assistant, then the studio, then the production company.
 - [ ] Watch the production company's end date (late fees after it)
 - [ ] Send the edits-from-recording log to the publisher and the typesetter
 - [ ] Commentary is one block after the full book read, from a question doc sent to the director ahead of time
-
----
-
-## Open Items
-
-- [ ] **Who prepares the pickup document:** the engineer, or our team (Book CEO). Unresolved. Until it is decided, name an owner before each pickup session. The engineer or producer still arrives with the finished document and every clip cued.

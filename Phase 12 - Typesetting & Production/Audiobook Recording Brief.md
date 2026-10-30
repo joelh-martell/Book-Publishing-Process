@@ -33,7 +33,7 @@ Day-of prep, the pickup document, and upgrades for next time are in `Audiobook P
 
 - [ ] All session files received and catalogued
 - [ ] Audio edited and produced (pacing, noise removal, levels)
-- [ ] Team listen-through complete, and the pickup session run from the pickup document
+- [ ] Team listen-through complete. Producer or engineer has prepared the pickup document, with clips cued, and the pickup session runs from that document.
 - [ ] Final audio reviewed by Book CEO
 - [ ] Delivered to publisher / distributor in required format
 - [ ] ACX, Audible, or distributor submission complete
